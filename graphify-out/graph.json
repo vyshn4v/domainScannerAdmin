@@ -1,0 +1,3822 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "angular.json",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L1",
+      "id": "angular_json",
+      "community": 5,
+      "norm_label": "angular.json"
+    },
+    {
+      "label": "$schema",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L2",
+      "id": "domain_scanner_admin_angular_schema",
+      "community": 5,
+      "norm_label": "$schema"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L3",
+      "id": "domain_scanner_admin_angular_version",
+      "community": 5,
+      "norm_label": "version"
+    },
+    {
+      "label": "newProjectRoot",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L4",
+      "id": "domain_scanner_admin_angular_newprojectroot",
+      "community": 5,
+      "norm_label": "newprojectroot"
+    },
+    {
+      "label": "projects",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L5",
+      "id": "domain_scanner_admin_angular_projects",
+      "community": 5,
+      "norm_label": "projects"
+    },
+    {
+      "label": "projectType",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L7",
+      "id": "domain_scanner_admin_angular_domain_scanner_admin_projecttype",
+      "community": 5,
+      "norm_label": "projecttype"
+    },
+    {
+      "label": "schematics",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L8",
+      "id": "domain_scanner_admin_angular_domain_scanner_admin_schematics",
+      "community": 5,
+      "norm_label": "schematics"
+    },
+    {
+      "label": "root",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L9",
+      "id": "domain_scanner_admin_angular_domain_scanner_admin_root",
+      "community": 5,
+      "norm_label": "root"
+    },
+    {
+      "label": "sourceRoot",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L10",
+      "id": "domain_scanner_admin_angular_domain_scanner_admin_sourceroot",
+      "community": 5,
+      "norm_label": "sourceroot"
+    },
+    {
+      "label": "prefix",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L11",
+      "id": "domain_scanner_admin_angular_domain_scanner_admin_prefix",
+      "community": 5,
+      "norm_label": "prefix"
+    },
+    {
+      "label": "architect",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L12",
+      "id": "domain_scanner_admin_angular_domain_scanner_admin_architect",
+      "community": 0,
+      "norm_label": "architect"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L13",
+      "id": "domain_scanner_admin_angular_architect_build",
+      "community": 0,
+      "norm_label": "build"
+    },
+    {
+      "label": "outputPath",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L16",
+      "id": "domain_scanner_admin_angular_options_outputpath",
+      "community": 0,
+      "norm_label": "outputpath"
+    },
+    {
+      "label": "index",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L17",
+      "id": "domain_scanner_admin_angular_options_index",
+      "community": 0,
+      "norm_label": "index"
+    },
+    {
+      "label": "browser",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L18",
+      "id": "domain_scanner_admin_angular_options_browser",
+      "community": 0,
+      "norm_label": "browser"
+    },
+    {
+      "label": "polyfills",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L19",
+      "id": "domain_scanner_admin_angular_options_polyfills",
+      "community": 0,
+      "norm_label": "polyfills"
+    },
+    {
+      "label": "tsConfig",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L20",
+      "id": "domain_scanner_admin_angular_options_tsconfig",
+      "community": 0,
+      "norm_label": "tsconfig"
+    },
+    {
+      "label": "assets",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L21",
+      "id": "domain_scanner_admin_angular_options_assets",
+      "community": 0,
+      "norm_label": "assets"
+    },
+    {
+      "label": "styles",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L22",
+      "id": "domain_scanner_admin_angular_options_styles",
+      "community": 0,
+      "norm_label": "styles"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L23",
+      "id": "domain_scanner_admin_angular_options_scripts",
+      "community": 0,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "configurations",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L25",
+      "id": "domain_scanner_admin_angular_build_configurations",
+      "community": 0,
+      "norm_label": "configurations"
+    },
+    {
+      "label": "production",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L26",
+      "id": "domain_scanner_admin_angular_configurations_production",
+      "community": 0,
+      "norm_label": "production"
+    },
+    {
+      "label": "fileReplacements",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L27",
+      "id": "domain_scanner_admin_angular_production_filereplacements",
+      "community": 0,
+      "norm_label": "filereplacements"
+    },
+    {
+      "label": "budgets",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L33",
+      "id": "domain_scanner_admin_angular_production_budgets",
+      "community": 0,
+      "norm_label": "budgets"
+    },
+    {
+      "label": "outputHashing",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L45",
+      "id": "domain_scanner_admin_angular_production_outputhashing",
+      "community": 0,
+      "norm_label": "outputhashing"
+    },
+    {
+      "label": "development",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L47",
+      "id": "domain_scanner_admin_angular_configurations_development",
+      "community": 0,
+      "norm_label": "development"
+    },
+    {
+      "label": "optimization",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L48",
+      "id": "domain_scanner_admin_angular_development_optimization",
+      "community": 0,
+      "norm_label": "optimization"
+    },
+    {
+      "label": "extractLicenses",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L49",
+      "id": "domain_scanner_admin_angular_development_extractlicenses",
+      "community": 0,
+      "norm_label": "extractlicenses"
+    },
+    {
+      "label": "sourceMap",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L50",
+      "id": "domain_scanner_admin_angular_development_sourcemap",
+      "community": 0,
+      "norm_label": "sourcemap"
+    },
+    {
+      "label": "defaultConfiguration",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L53",
+      "id": "domain_scanner_admin_angular_build_defaultconfiguration",
+      "community": 0,
+      "norm_label": "defaultconfiguration"
+    },
+    {
+      "label": "serve",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L55",
+      "id": "domain_scanner_admin_angular_architect_serve",
+      "community": 0,
+      "norm_label": "serve"
+    },
+    {
+      "label": "allowedHosts",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L58",
+      "id": "domain_scanner_admin_angular_options_allowedhosts",
+      "community": 0,
+      "norm_label": "allowedhosts"
+    },
+    {
+      "label": "extract-i18n",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L73",
+      "id": "domain_scanner_admin_angular_architect_extract_i18n",
+      "community": 0,
+      "norm_label": "extract-i18n"
+    },
+    {
+      "label": "buildTarget",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L76",
+      "id": "domain_scanner_admin_angular_options_buildtarget",
+      "community": 0,
+      "norm_label": "buildtarget"
+    },
+    {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L79",
+      "id": "domain_scanner_admin_angular_architect_test",
+      "community": 0,
+      "norm_label": "test"
+    },
+    {
+      "label": "builder",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L80",
+      "id": "domain_scanner_admin_angular_test_builder",
+      "community": 0,
+      "norm_label": "builder"
+    },
+    {
+      "label": "options",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L81",
+      "id": "domain_scanner_admin_angular_test_options",
+      "community": 0,
+      "norm_label": "options"
+    },
+    {
+      "label": "cli",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L92",
+      "id": "domain_scanner_admin_angular_cli",
+      "community": 5,
+      "norm_label": "cli"
+    },
+    {
+      "label": "analytics",
+      "file_type": "code",
+      "source_file": "angular.json",
+      "source_location": "L93",
+      "id": "domain_scanner_admin_angular_cli_analytics",
+      "community": 5,
+      "norm_label": "analytics"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L1",
+      "id": "package_json",
+      "community": 10,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "id": "domain_scanner_admin_package_name",
+      "community": 10,
+      "norm_label": "name"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "id": "domain_scanner_admin_package_version",
+      "community": 10,
+      "norm_label": "version"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "id": "domain_scanner_admin_package_scripts",
+      "community": 10,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "ng",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "id": "domain_scanner_admin_package_scripts_ng",
+      "community": 10,
+      "norm_label": "ng"
+    },
+    {
+      "label": "start",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "id": "domain_scanner_admin_package_scripts_start",
+      "community": 10,
+      "norm_label": "start"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "id": "domain_scanner_admin_package_scripts_build",
+      "community": 10,
+      "norm_label": "build"
+    },
+    {
+      "label": "watch",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "id": "domain_scanner_admin_package_scripts_watch",
+      "community": 10,
+      "norm_label": "watch"
+    },
+    {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "id": "domain_scanner_admin_package_scripts_test",
+      "community": 10,
+      "norm_label": "test"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "id": "domain_scanner_admin_package_private",
+      "community": 10,
+      "norm_label": "private"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "id": "domain_scanner_admin_package_dependencies",
+      "community": 8,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "@angular/animations",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "id": "domain_scanner_admin_package_dependencies_angular_animations",
+      "community": 8,
+      "norm_label": "@angular/animations"
+    },
+    {
+      "label": "@angular/common",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "id": "domain_scanner_admin_package_dependencies_angular_common",
+      "community": 8,
+      "norm_label": "@angular/common"
+    },
+    {
+      "label": "@angular/compiler",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "id": "domain_scanner_admin_package_dependencies_angular_compiler",
+      "community": 8,
+      "norm_label": "@angular/compiler"
+    },
+    {
+      "label": "@angular/core",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "id": "domain_scanner_admin_package_dependencies_angular_core",
+      "community": 8,
+      "norm_label": "@angular/core"
+    },
+    {
+      "label": "@angular/forms",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "id": "domain_scanner_admin_package_dependencies_angular_forms",
+      "community": 8,
+      "norm_label": "@angular/forms"
+    },
+    {
+      "label": "@angular/platform-browser",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L18",
+      "id": "domain_scanner_admin_package_dependencies_angular_platform_browser",
+      "community": 8,
+      "norm_label": "@angular/platform-browser"
+    },
+    {
+      "label": "@angular/router",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "id": "domain_scanner_admin_package_dependencies_angular_router",
+      "community": 8,
+      "norm_label": "@angular/router"
+    },
+    {
+      "label": "rxjs",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "id": "domain_scanner_admin_package_dependencies_rxjs",
+      "community": 8,
+      "norm_label": "rxjs"
+    },
+    {
+      "label": "tslib",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "id": "domain_scanner_admin_package_dependencies_tslib",
+      "community": 8,
+      "norm_label": "tslib"
+    },
+    {
+      "label": "zone.js",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "id": "domain_scanner_admin_package_dependencies_zone_js",
+      "community": 8,
+      "norm_label": "zone.js"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "id": "domain_scanner_admin_package_devdependencies",
+      "community": 7,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@angular-devkit/build-angular",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "id": "domain_scanner_admin_package_devdependencies_angular_devkit_build_angular",
+      "community": 7,
+      "norm_label": "@angular-devkit/build-angular"
+    },
+    {
+      "label": "@angular/cli",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L27",
+      "id": "domain_scanner_admin_package_devdependencies_angular_cli",
+      "community": 7,
+      "norm_label": "@angular/cli"
+    },
+    {
+      "label": "@types/jasmine",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "id": "domain_scanner_admin_package_devdependencies_types_jasmine",
+      "community": 7,
+      "norm_label": "@types/jasmine"
+    },
+    {
+      "label": "jasmine-core",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "id": "domain_scanner_admin_package_devdependencies_jasmine_core",
+      "community": 7,
+      "norm_label": "jasmine-core"
+    },
+    {
+      "label": "karma",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L31",
+      "id": "domain_scanner_admin_package_devdependencies_karma",
+      "community": 7,
+      "norm_label": "karma"
+    },
+    {
+      "label": "karma-chrome-launcher",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L32",
+      "id": "domain_scanner_admin_package_devdependencies_karma_chrome_launcher",
+      "community": 7,
+      "norm_label": "karma-chrome-launcher"
+    },
+    {
+      "label": "karma-coverage",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L33",
+      "id": "domain_scanner_admin_package_devdependencies_karma_coverage",
+      "community": 7,
+      "norm_label": "karma-coverage"
+    },
+    {
+      "label": "karma-jasmine",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L34",
+      "id": "domain_scanner_admin_package_devdependencies_karma_jasmine",
+      "community": 7,
+      "norm_label": "karma-jasmine"
+    },
+    {
+      "label": "karma-jasmine-html-reporter",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L35",
+      "id": "domain_scanner_admin_package_devdependencies_karma_jasmine_html_reporter",
+      "community": 7,
+      "norm_label": "karma-jasmine-html-reporter"
+    },
+    {
+      "label": "typescript",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L36",
+      "id": "domain_scanner_admin_package_devdependencies_typescript",
+      "community": 7,
+      "norm_label": "typescript"
+    },
+    {
+      "label": "tsconfig.app.json",
+      "file_type": "code",
+      "source_file": "tsconfig.app.json",
+      "source_location": "L1",
+      "id": "tsconfig_app_json",
+      "community": 16,
+      "norm_label": "tsconfig.app.json"
+    },
+    {
+      "label": "tsconfig.json",
+      "file_type": "code",
+      "source_file": "tsconfig.json",
+      "source_location": "L1",
+      "id": "tsconfig_json",
+      "community": 17,
+      "norm_label": "tsconfig.json"
+    },
+    {
+      "label": "tsconfig.spec.json",
+      "file_type": "code",
+      "source_file": "tsconfig.spec.json",
+      "source_location": "L1",
+      "id": "tsconfig_spec_json",
+      "community": 18,
+      "norm_label": "tsconfig.spec.json"
+    },
+    {
+      "label": "extensions.json",
+      "file_type": "code",
+      "source_file": ".vscode/extensions.json",
+      "source_location": "L1",
+      "id": "vscode_extensions_json",
+      "community": 15,
+      "norm_label": "extensions.json"
+    },
+    {
+      "label": "recommendations",
+      "file_type": "code",
+      "source_file": ".vscode/extensions.json",
+      "source_location": "L3",
+      "id": "vscode_extensions_recommendations",
+      "community": 15,
+      "norm_label": "recommendations"
+    },
+    {
+      "label": "launch.json",
+      "file_type": "code",
+      "source_file": ".vscode/launch.json",
+      "source_location": "L1",
+      "id": "vscode_launch_json",
+      "community": 12,
+      "norm_label": "launch.json"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": ".vscode/launch.json",
+      "source_location": "L3",
+      "id": "vscode_launch_version",
+      "community": 12,
+      "norm_label": "version"
+    },
+    {
+      "label": "configurations",
+      "file_type": "code",
+      "source_file": ".vscode/launch.json",
+      "source_location": "L4",
+      "id": "vscode_launch_configurations",
+      "community": 12,
+      "norm_label": "configurations"
+    },
+    {
+      "label": "tasks.json",
+      "file_type": "code",
+      "source_file": ".vscode/tasks.json",
+      "source_location": "L1",
+      "id": "vscode_tasks_json",
+      "community": 13,
+      "norm_label": "tasks.json"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": ".vscode/tasks.json",
+      "source_location": "L3",
+      "id": "vscode_tasks_version",
+      "community": 13,
+      "norm_label": "version"
+    },
+    {
+      "label": "tasks",
+      "file_type": "code",
+      "source_file": ".vscode/tasks.json",
+      "source_location": "L4",
+      "id": "vscode_tasks_tasks",
+      "community": 13,
+      "norm_label": "tasks"
+    },
+    {
+      "label": "main.ts",
+      "file_type": "code",
+      "source_file": "src/main.ts",
+      "source_location": "L1",
+      "id": "src_main_ts",
+      "community": 1,
+      "norm_label": "main.ts"
+    },
+    {
+      "label": "app.component.spec.ts",
+      "file_type": "code",
+      "source_file": "src/app/app.component.spec.ts",
+      "source_location": "L1",
+      "id": "src_app_app_component_spec_ts",
+      "community": 1,
+      "norm_label": "app.component.spec.ts"
+    },
+    {
+      "label": "fixture",
+      "file_type": "code",
+      "source_file": "src/app/app.component.spec.ts",
+      "source_location": "L12",
+      "id": "app_app_component_spec_fixture",
+      "community": 1,
+      "norm_label": "fixture"
+    },
+    {
+      "label": "compiled",
+      "file_type": "code",
+      "source_file": "src/app/app.component.spec.ts",
+      "source_location": "L26",
+      "id": "app_app_component_spec_compiled",
+      "community": 1,
+      "norm_label": "compiled"
+    },
+    {
+      "label": "app.component.ts",
+      "file_type": "code",
+      "source_file": "src/app/app.component.ts",
+      "source_location": "L1",
+      "id": "src_app_app_component_ts",
+      "community": 1,
+      "norm_label": "app.component.ts"
+    },
+    {
+      "label": "app.config.ts",
+      "file_type": "code",
+      "source_file": "src/app/app.config.ts",
+      "source_location": "L1",
+      "id": "src_app_app_config_ts",
+      "community": 1,
+      "norm_label": "app.config.ts"
+    },
+    {
+      "label": "app.routes.ts",
+      "file_type": "code",
+      "source_file": "src/app/app.routes.ts",
+      "source_location": "L1",
+      "id": "src_app_app_routes_ts",
+      "community": 1,
+      "norm_label": "app.routes.ts"
+    },
+    {
+      "label": "routes",
+      "file_type": "code",
+      "source_file": "src/app/app.routes.ts",
+      "source_location": "L7",
+      "id": "app_app_routes_routes",
+      "community": 1,
+      "norm_label": "routes"
+    },
+    {
+      "label": "authGuard()",
+      "file_type": "code",
+      "source_file": "src/app/core/auth/auth.guard.ts",
+      "source_location": "L6",
+      "id": "auth_auth_guard_authguard",
+      "community": 1,
+      "norm_label": "authguard()"
+    },
+    {
+      "label": "AuthService",
+      "file_type": "code",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L10",
+      "id": "auth_auth_service_authservice",
+      "community": 1,
+      "norm_label": "authservice"
+    },
+    {
+      "label": ".currentUser()",
+      "file_type": "code",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L18",
+      "id": "auth_auth_service_authservice_currentuser",
+      "community": 1,
+      "norm_label": ".currentuser()"
+    },
+    {
+      "label": ".validateSession()",
+      "file_type": "code",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L31",
+      "id": "auth_auth_service_authservice_validatesession",
+      "community": 1,
+      "norm_label": ".validatesession()"
+    },
+    {
+      "label": ".logout()",
+      "file_type": "code",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L59",
+      "id": "auth_auth_service_authservice_logout",
+      "community": 1,
+      "norm_label": ".logout()"
+    },
+    {
+      "label": ".redirectToLogin()",
+      "file_type": "code",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L74",
+      "id": "auth_auth_service_authservice_redirecttologin",
+      "community": 1,
+      "norm_label": ".redirecttologin()"
+    },
+    {
+      "label": "auth.interceptor.ts",
+      "file_type": "code",
+      "source_file": "src/app/core/interceptors/auth.interceptor.ts",
+      "source_location": "L1",
+      "id": "src_app_core_interceptors_auth_interceptor_ts",
+      "community": 1,
+      "norm_label": "auth.interceptor.ts"
+    },
+    {
+      "label": "ApiService",
+      "file_type": "code",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L9",
+      "id": "services_api_service_apiservice",
+      "community": 6,
+      "norm_label": "apiservice"
+    },
+    {
+      "label": ".get()",
+      "file_type": "code",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L12",
+      "id": "services_api_service_apiservice_get",
+      "community": 6,
+      "norm_label": ".get()"
+    },
+    {
+      "label": ".post()",
+      "file_type": "code",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L16",
+      "id": "services_api_service_apiservice_post",
+      "community": 6,
+      "norm_label": ".post()"
+    },
+    {
+      "label": ".put()",
+      "file_type": "code",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L20",
+      "id": "services_api_service_apiservice_put",
+      "community": 6,
+      "norm_label": ".put()"
+    },
+    {
+      "label": ".delete()",
+      "file_type": "code",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L24",
+      "id": "services_api_service_apiservice_delete",
+      "community": 6,
+      "norm_label": ".delete()"
+    },
+    {
+      "label": "dashboard.component.spec.ts",
+      "file_type": "code",
+      "source_file": "src/app/features/dashboard/dashboard.component.spec.ts",
+      "source_location": "L1",
+      "id": "src_app_features_dashboard_dashboard_component_spec_ts",
+      "community": 2,
+      "norm_label": "dashboard.component.spec.ts"
+    },
+    {
+      "label": "DashboardComponent",
+      "file_type": "code",
+      "source_file": "src/app/features/dashboard/dashboard.component.ts",
+      "source_location": "L14",
+      "id": "dashboard_dashboard_component_dashboardcomponent",
+      "community": 2,
+      "norm_label": "dashboardcomponent"
+    },
+    {
+      "label": ".ngOnInit()",
+      "file_type": "code",
+      "source_file": "src/app/features/dashboard/dashboard.component.ts",
+      "source_location": "L20",
+      "id": "dashboard_dashboard_component_dashboardcomponent_ngoninit",
+      "community": 2,
+      "norm_label": ".ngoninit()"
+    },
+    {
+      "label": "DashboardStats",
+      "file_type": "code",
+      "source_file": "src/app/features/dashboard/dashboard.service.ts",
+      "source_location": "L5",
+      "id": "dashboard_dashboard_service_dashboardstats",
+      "community": 6,
+      "norm_label": "dashboardstats"
+    },
+    {
+      "label": "DashboardService",
+      "file_type": "code",
+      "source_file": "src/app/features/dashboard/dashboard.service.ts",
+      "source_location": "L12",
+      "id": "dashboard_dashboard_service_dashboardservice",
+      "community": 6,
+      "norm_label": "dashboardservice"
+    },
+    {
+      "label": ".getStats()",
+      "file_type": "code",
+      "source_file": "src/app/features/dashboard/dashboard.service.ts",
+      "source_location": "L15",
+      "id": "dashboard_dashboard_service_dashboardservice_getstats",
+      "community": 6,
+      "norm_label": ".getstats()"
+    },
+    {
+      "label": "domain-list.component.ts",
+      "file_type": "code",
+      "source_file": "src/app/features/domain-list/domain-list.component.ts",
+      "source_location": "L1",
+      "id": "src_app_features_domain_list_domain_list_component_ts",
+      "community": 2,
+      "norm_label": "domain-list.component.ts"
+    },
+    {
+      "label": ".ngOnInit()",
+      "file_type": "code",
+      "source_file": "src/app/features/domain-list/domain-list.component.ts",
+      "source_location": "L20",
+      "id": "domain_list_domain_list_component_domainlistcomponent_ngoninit",
+      "community": 2,
+      "norm_label": ".ngoninit()"
+    },
+    {
+      "label": "domain.service.ts",
+      "file_type": "code",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L1",
+      "id": "src_app_features_domain_list_domain_service_ts",
+      "community": 2,
+      "norm_label": "domain.service.ts"
+    },
+    {
+      "label": "ScanListResponse",
+      "file_type": "code",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L6",
+      "id": "domain_list_domain_service_scanlistresponse",
+      "community": 2,
+      "norm_label": "scanlistresponse"
+    },
+    {
+      "label": "AdminService",
+      "file_type": "code",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L14",
+      "id": "domain_list_domain_service_adminservice",
+      "community": 2,
+      "norm_label": "adminservice"
+    },
+    {
+      "label": ".getAllScans()",
+      "file_type": "code",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L17",
+      "id": "domain_list_domain_service_adminservice_getallscans",
+      "community": 2,
+      "norm_label": ".getallscans()"
+    },
+    {
+      "label": "PlansComponent",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L12",
+      "id": "plans_plans_component_planscomponent",
+      "community": 3,
+      "norm_label": "planscomponent"
+    },
+    {
+      "label": ".ngOnInit()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L33",
+      "id": "plans_plans_component_planscomponent_ngoninit",
+      "community": 3,
+      "norm_label": ".ngoninit()"
+    },
+    {
+      "label": ".loadPlans()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L37",
+      "id": "plans_plans_component_planscomponent_loadplans",
+      "community": 3,
+      "norm_label": ".loadplans()"
+    },
+    {
+      "label": ".openAddModal()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L51",
+      "id": "plans_plans_component_planscomponent_openaddmodal",
+      "community": 3,
+      "norm_label": ".openaddmodal()"
+    },
+    {
+      "label": ".openEditModal()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L65",
+      "id": "plans_plans_component_planscomponent_openeditmodal",
+      "community": 3,
+      "norm_label": ".openeditmodal()"
+    },
+    {
+      "label": ".closeModal()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L79",
+      "id": "plans_plans_component_planscomponent_closemodal",
+      "community": 3,
+      "norm_label": ".closemodal()"
+    },
+    {
+      "label": ".savePlan()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L83",
+      "id": "plans_plans_component_planscomponent_saveplan",
+      "community": 3,
+      "norm_label": ".saveplan()"
+    },
+    {
+      "label": ".deletePlan()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L110",
+      "id": "plans_plans_component_planscomponent_deleteplan",
+      "community": 3,
+      "norm_label": ".deleteplan()"
+    },
+    {
+      "label": "Plan",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L6",
+      "id": "plans_plans_service_plan",
+      "community": 3,
+      "norm_label": "plan"
+    },
+    {
+      "label": "CreatePlanDto",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L18",
+      "id": "plans_plans_service_createplandto",
+      "community": 3,
+      "norm_label": "createplandto"
+    },
+    {
+      "label": "UpdatePlanDto",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L27",
+      "id": "plans_plans_service_updateplandto",
+      "community": 3,
+      "norm_label": "updateplandto"
+    },
+    {
+      "label": "PlansService",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L32",
+      "id": "plans_plans_service_plansservice",
+      "community": 3,
+      "norm_label": "plansservice"
+    },
+    {
+      "label": ".getPlans()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L36",
+      "id": "plans_plans_service_plansservice_getplans",
+      "community": 3,
+      "norm_label": ".getplans()"
+    },
+    {
+      "label": ".deletePlan()",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L48",
+      "id": "plans_plans_service_plansservice_deleteplan",
+      "community": 3,
+      "norm_label": ".deleteplan()"
+    },
+    {
+      "label": "ScansComponent",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L13",
+      "id": "scans_scans_component_scanscomponent",
+      "community": 9,
+      "norm_label": "scanscomponent"
+    },
+    {
+      "label": ".ngOnInit()",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L31",
+      "id": "scans_scans_component_scanscomponent_ngoninit",
+      "community": 9,
+      "norm_label": ".ngoninit()"
+    },
+    {
+      "label": ".loadUsers()",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L36",
+      "id": "scans_scans_component_scanscomponent_loadusers",
+      "community": 9,
+      "norm_label": ".loadusers()"
+    },
+    {
+      "label": ".loadScans()",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L43",
+      "id": "scans_scans_component_scanscomponent_loadscans",
+      "community": 9,
+      "norm_label": ".loadscans()"
+    },
+    {
+      "label": ".onFilterChange()",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L64",
+      "id": "scans_scans_component_scanscomponent_onfilterchange",
+      "community": 9,
+      "norm_label": ".onfilterchange()"
+    },
+    {
+      "label": ".nextPage()",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L69",
+      "id": "scans_scans_component_scanscomponent_nextpage",
+      "community": 9,
+      "norm_label": ".nextpage()"
+    },
+    {
+      "label": ".prevPage()",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L76",
+      "id": "scans_scans_component_scanscomponent_prevpage",
+      "community": 9,
+      "norm_label": ".prevpage()"
+    },
+    {
+      "label": "Scan",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L5",
+      "id": "scans_scans_service_scan",
+      "community": 9,
+      "norm_label": "scan"
+    },
+    {
+      "label": "PaginatedScans",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L19",
+      "id": "scans_scans_service_paginatedscans",
+      "community": 9,
+      "norm_label": "paginatedscans"
+    },
+    {
+      "label": "ScansService",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L30",
+      "id": "scans_scans_service_scansservice",
+      "community": 9,
+      "norm_label": "scansservice"
+    },
+    {
+      "label": ".getAllScans()",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L33",
+      "id": "scans_scans_service_scansservice_getallscans",
+      "community": 9,
+      "norm_label": ".getallscans()"
+    },
+    {
+      "label": "UsersComponent",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L11",
+      "id": "users_users_component_userscomponent",
+      "community": 4,
+      "norm_label": "userscomponent"
+    },
+    {
+      "label": ".ngOnInit()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L21",
+      "id": "users_users_component_userscomponent_ngoninit",
+      "community": 4,
+      "norm_label": ".ngoninit()"
+    },
+    {
+      "label": ".loadUsers()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L25",
+      "id": "users_users_component_userscomponent_loadusers",
+      "community": 4,
+      "norm_label": ".loadusers()"
+    },
+    {
+      "label": ".openSsoModal()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L39",
+      "id": "users_users_component_userscomponent_openssomodal",
+      "community": 4,
+      "norm_label": ".openssomodal()"
+    },
+    {
+      "label": ".closeSsoModal()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L56",
+      "id": "users_users_component_userscomponent_closessomodal",
+      "community": 4,
+      "norm_label": ".closessomodal()"
+    },
+    {
+      "label": ".addUser()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L60",
+      "id": "users_users_component_userscomponent_adduser",
+      "community": 4,
+      "norm_label": ".adduser()"
+    },
+    {
+      "label": ".toggleRevoke()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L72",
+      "id": "users_users_component_userscomponent_togglerevoke",
+      "community": 4,
+      "norm_label": ".togglerevoke()"
+    },
+    {
+      "label": "User",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L5",
+      "id": "users_users_service_user",
+      "community": 4,
+      "norm_label": "user"
+    },
+    {
+      "label": "SsoUser",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L13",
+      "id": "users_users_service_ssouser",
+      "community": 4,
+      "norm_label": "ssouser"
+    },
+    {
+      "label": "UsersService",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L24",
+      "id": "users_users_service_usersservice",
+      "community": 4,
+      "norm_label": "usersservice"
+    },
+    {
+      "label": ".getUsers()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L27",
+      "id": "users_users_service_usersservice_getusers",
+      "community": 4,
+      "norm_label": ".getusers()"
+    },
+    {
+      "label": ".getSsoUsers()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L31",
+      "id": "users_users_service_usersservice_getssousers",
+      "community": 4,
+      "norm_label": ".getssousers()"
+    },
+    {
+      "label": ".addUserFromSso()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L35",
+      "id": "users_users_service_usersservice_adduserfromsso",
+      "community": 4,
+      "norm_label": ".adduserfromsso()"
+    },
+    {
+      "label": ".revokeUser()",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L39",
+      "id": "users_users_service_usersservice_revokeuser",
+      "community": 4,
+      "norm_label": ".revokeuser()"
+    },
+    {
+      "label": "data-table.component.spec.ts",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/data-table/data-table.component.spec.ts",
+      "source_location": "L1",
+      "id": "src_app_shared_components_data_table_data_table_component_spec_ts",
+      "community": 2,
+      "norm_label": "data-table.component.spec.ts"
+    },
+    {
+      "label": "Column",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/data-table/data-table.component.ts",
+      "source_location": "L4",
+      "id": "data_table_data_table_component_column",
+      "community": 2,
+      "norm_label": "column"
+    },
+    {
+      "label": "DataTableComponent",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/data-table/data-table.component.ts",
+      "source_location": "L16",
+      "id": "data_table_data_table_component_datatablecomponent",
+      "community": 2,
+      "norm_label": "datatablecomponent"
+    },
+    {
+      "label": ".onRowClick()",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/data-table/data-table.component.ts",
+      "source_location": "L21",
+      "id": "data_table_data_table_component_datatablecomponent_onrowclick",
+      "community": 2,
+      "norm_label": ".onrowclick()"
+    },
+    {
+      "label": "layout.component.spec.ts",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/layout/layout.component.spec.ts",
+      "source_location": "L1",
+      "id": "src_app_shared_components_layout_layout_component_spec_ts",
+      "community": 1,
+      "norm_label": "layout.component.spec.ts"
+    },
+    {
+      "label": "LayoutComponent",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L13",
+      "id": "layout_layout_component_layoutcomponent",
+      "community": 1,
+      "norm_label": "layoutcomponent"
+    },
+    {
+      "label": ".userName()",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L17",
+      "id": "layout_layout_component_layoutcomponent_username",
+      "community": 1,
+      "norm_label": ".username()"
+    },
+    {
+      "label": ".userInitial()",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L21",
+      "id": "layout_layout_component_layoutcomponent_userinitial",
+      "community": 1,
+      "norm_label": ".userinitial()"
+    },
+    {
+      "label": ".toggleSidebar()",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L25",
+      "id": "layout_layout_component_layoutcomponent_togglesidebar",
+      "community": 1,
+      "norm_label": ".togglesidebar()"
+    },
+    {
+      "label": ".logout()",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L29",
+      "id": "layout_layout_component_layoutcomponent_logout",
+      "community": 1,
+      "norm_label": ".logout()"
+    },
+    {
+      "label": "metric-card.component.spec.ts",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/metric-card/metric-card.component.spec.ts",
+      "source_location": "L1",
+      "id": "src_app_shared_components_metric_card_metric_card_component_spec_ts",
+      "community": 2,
+      "norm_label": "metric-card.component.spec.ts"
+    },
+    {
+      "label": "MetricCardComponent",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/metric-card/metric-card.component.ts",
+      "source_location": "L11",
+      "id": "metric_card_metric_card_component_metriccardcomponent",
+      "community": 2,
+      "norm_label": "metriccardcomponent"
+    },
+    {
+      "label": "environment.prod.ts",
+      "file_type": "code",
+      "source_file": "src/environments/environment.prod.ts",
+      "source_location": "L1",
+      "id": "src_environments_environment_prod_ts",
+      "community": 6,
+      "norm_label": "environment.prod.ts"
+    },
+    {
+      "label": "environment.ts",
+      "file_type": "code",
+      "source_file": "src/environments/environment.ts",
+      "source_location": "L1",
+      "id": "src_environments_environment_ts",
+      "community": 6,
+      "norm_label": "environment.ts"
+    },
+    {
+      "label": "environment",
+      "file_type": "code",
+      "source_file": "src/environments/environment.ts",
+      "source_location": "L1",
+      "id": "environments_environment_environment",
+      "community": 6,
+      "norm_label": "environment"
+    },
+    {
+      "label": "DomainScannerAdmin",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "readme_domainscanneradmin",
+      "community": 5,
+      "norm_label": "domainscanneradmin"
+    },
+    {
+      "label": "app-root",
+      "file_type": "code",
+      "source_file": "src/index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "index_app_root",
+      "community": 11,
+      "norm_label": "app-root"
+    },
+    {
+      "label": "app-layout",
+      "file_type": "code",
+      "source_file": "src/app/app.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "app_component_app_layout",
+      "community": 11,
+      "norm_label": "app-layout"
+    },
+    {
+      "label": "app-metric-card",
+      "file_type": "code",
+      "source_file": "src/app/features/dashboard/dashboard.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "dashboard_component_metric_card",
+      "community": 11,
+      "norm_label": "app-metric-card"
+    },
+    {
+      "label": "app-data-table",
+      "file_type": "code",
+      "source_file": "src/app/features/domain-list/domain-list.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "domain_list_component_data_table",
+      "community": 14,
+      "norm_label": "app-data-table"
+    },
+    {
+      "label": "Plans Management",
+      "file_type": "code",
+      "source_file": "src/app/features/plans/plans.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "plans_component_plans_management",
+      "community": 11,
+      "norm_label": "plans management"
+    },
+    {
+      "label": "All Scans",
+      "file_type": "code",
+      "source_file": "src/app/features/scans/scans.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "scans_component_all_scans",
+      "community": 11,
+      "norm_label": "all scans"
+    },
+    {
+      "label": "Application Users",
+      "file_type": "code",
+      "source_file": "src/app/features/users/users.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "users_component_application_users",
+      "community": 11,
+      "norm_label": "application users"
+    },
+    {
+      "label": "Data Table",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/data-table/data-table.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "data_table_component_table",
+      "community": 14,
+      "norm_label": "data table"
+    },
+    {
+      "label": "Admin Layout",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/layout/layout.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "layout_component_admin_layout",
+      "community": 11,
+      "norm_label": "admin layout"
+    },
+    {
+      "label": "Metric Card",
+      "file_type": "code",
+      "source_file": "src/app/shared/components/metric-card/metric-card.component.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "metric_card_component_stat_card",
+      "community": 11,
+      "norm_label": "metric card"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "angular_json",
+      "target": "domain_scanner_admin_angular_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "angular_json",
+      "target": "domain_scanner_admin_angular_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "angular_json",
+      "target": "domain_scanner_admin_angular_newprojectroot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "angular_json",
+      "target": "domain_scanner_admin_angular_projects",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "angular_json",
+      "target": "domain_scanner_admin_angular_cli",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_projects",
+      "target": "readme_domainscanneradmin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "readme_domainscanneradmin",
+      "target": "domain_scanner_admin_angular_domain_scanner_admin_projecttype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "readme_domainscanneradmin",
+      "target": "domain_scanner_admin_angular_domain_scanner_admin_schematics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "readme_domainscanneradmin",
+      "target": "domain_scanner_admin_angular_domain_scanner_admin_root",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "readme_domainscanneradmin",
+      "target": "domain_scanner_admin_angular_domain_scanner_admin_sourceroot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "readme_domainscanneradmin",
+      "target": "domain_scanner_admin_angular_domain_scanner_admin_prefix",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "readme_domainscanneradmin",
+      "target": "domain_scanner_admin_angular_domain_scanner_admin_architect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_domain_scanner_admin_architect",
+      "target": "domain_scanner_admin_angular_architect_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_domain_scanner_admin_architect",
+      "target": "domain_scanner_admin_angular_architect_serve",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_domain_scanner_admin_architect",
+      "target": "domain_scanner_admin_angular_architect_extract_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_domain_scanner_admin_architect",
+      "target": "domain_scanner_admin_angular_architect_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_build",
+      "target": "domain_scanner_admin_angular_test_builder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_build",
+      "target": "domain_scanner_admin_angular_test_options",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_build",
+      "target": "domain_scanner_admin_angular_build_configurations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_build",
+      "target": "domain_scanner_admin_angular_build_defaultconfiguration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_outputpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_browser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_polyfills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_tsconfig",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_assets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_styles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_build_configurations",
+      "target": "domain_scanner_admin_angular_configurations_production",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_build_configurations",
+      "target": "domain_scanner_admin_angular_configurations_development",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_serve",
+      "target": "domain_scanner_admin_angular_build_configurations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_production",
+      "target": "domain_scanner_admin_angular_production_filereplacements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_production",
+      "target": "domain_scanner_admin_angular_production_budgets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_production",
+      "target": "domain_scanner_admin_angular_production_outputhashing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_production",
+      "target": "domain_scanner_admin_angular_options_buildtarget",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_development",
+      "target": "domain_scanner_admin_angular_development_optimization",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_development",
+      "target": "domain_scanner_admin_angular_development_extractlicenses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_development",
+      "target": "domain_scanner_admin_angular_development_sourcemap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_configurations_development",
+      "target": "domain_scanner_admin_angular_options_buildtarget",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_serve",
+      "target": "domain_scanner_admin_angular_build_defaultconfiguration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_serve",
+      "target": "domain_scanner_admin_angular_test_builder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_serve",
+      "target": "domain_scanner_admin_angular_test_options",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_allowedhosts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_extract_i18n",
+      "target": "domain_scanner_admin_angular_test_builder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_extract_i18n",
+      "target": "domain_scanner_admin_angular_test_options",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_test_options",
+      "target": "domain_scanner_admin_angular_options_buildtarget",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_test",
+      "target": "domain_scanner_admin_angular_test_builder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_architect_test",
+      "target": "domain_scanner_admin_angular_test_options",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "angular.json",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_angular_cli",
+      "target": "domain_scanner_admin_angular_cli_analytics",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "domain_scanner_admin_package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "domain_scanner_admin_package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "domain_scanner_admin_package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "domain_scanner_admin_package_private",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "domain_scanner_admin_package_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "package_json",
+      "target": "domain_scanner_admin_package_devdependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_scripts",
+      "target": "domain_scanner_admin_package_scripts_ng",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_scripts",
+      "target": "domain_scanner_admin_package_scripts_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_scripts",
+      "target": "domain_scanner_admin_package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_scripts",
+      "target": "domain_scanner_admin_package_scripts_watch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_scripts",
+      "target": "domain_scanner_admin_package_scripts_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_animations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_common",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_compiler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_core",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_forms",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_platform_browser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_router",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_rxjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_tslib",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_dependencies",
+      "target": "domain_scanner_admin_package_dependencies_zone_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_dependencies_angular_compiler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_angular_devkit_build_angular",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_angular_cli",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_types_jasmine",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_jasmine_core",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_karma",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_karma_chrome_launcher",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_karma_coverage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_karma_jasmine",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_karma_jasmine_html_reporter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "domain_scanner_admin_package_devdependencies",
+      "target": "domain_scanner_admin_package_devdependencies_typescript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".vscode/extensions.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "vscode_extensions_json",
+      "target": "vscode_extensions_recommendations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".vscode/launch.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "vscode_launch_json",
+      "target": "vscode_launch_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".vscode/launch.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "vscode_launch_json",
+      "target": "vscode_launch_configurations",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".vscode/tasks.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "vscode_tasks_json",
+      "target": "vscode_tasks_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".vscode/tasks.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "vscode_tasks_json",
+      "target": "vscode_tasks_tasks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_main_ts",
+      "target": "src_app_app_config_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/main.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_main_ts",
+      "target": "src_app_app_component_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.component.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_app_component_spec_ts",
+      "target": "src_app_app_component_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.component.spec.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "src_app_app_component_spec_ts",
+      "target": "app_app_component_spec_fixture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.component.spec.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "src_app_app_component_spec_ts",
+      "target": "app_app_component_spec_compiled",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.component.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_app_component_ts",
+      "target": "layout_layout_component_layoutcomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.config.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_app_config_ts",
+      "target": "src_app_app_routes_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.config.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_app_config_ts",
+      "target": "app_app_routes_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.config.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_app_config_ts",
+      "target": "src_app_core_interceptors_auth_interceptor_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.routes.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_app_app_routes_ts",
+      "target": "auth_auth_guard_authguard",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.routes.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_app_routes_ts",
+      "target": "layout_layout_component_layoutcomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.routes.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_app_routes_ts",
+      "target": "users_users_component_userscomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.routes.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_app_routes_ts",
+      "target": "dashboard_dashboard_component_dashboardcomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/app.routes.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_app_routes_ts",
+      "target": "app_app_routes_routes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/auth/auth.guard.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "auth_auth_guard_authguard",
+      "target": "auth_auth_service_authservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "auth_auth_service_authservice",
+      "target": "src_environments_environment_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "auth_auth_service_authservice",
+      "target": "environments_environment_environment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "auth_auth_service_authservice",
+      "target": "auth_auth_service_authservice_currentuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "auth_auth_service_authservice",
+      "target": "auth_auth_service_authservice_validatesession",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "auth_auth_service_authservice",
+      "target": "auth_auth_service_authservice_logout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/auth/auth.service.ts",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "auth_auth_service_authservice",
+      "target": "auth_auth_service_authservice_redirecttologin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/interceptors/auth.interceptor.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_core_interceptors_auth_interceptor_ts",
+      "target": "auth_auth_service_authservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "layout_layout_component_layoutcomponent",
+      "target": "auth_auth_service_authservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "services_api_service_apiservice",
+      "target": "src_environments_environment_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "services_api_service_apiservice",
+      "target": "environments_environment_environment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "services_api_service_apiservice",
+      "target": "services_api_service_apiservice_get",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "services_api_service_apiservice",
+      "target": "services_api_service_apiservice_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "services_api_service_apiservice",
+      "target": "services_api_service_apiservice_put",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/core/services/api.service.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "services_api_service_apiservice",
+      "target": "services_api_service_apiservice_delete",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.service.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_service_dashboardservice",
+      "target": "services_api_service_apiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_service_ts",
+      "target": "services_api_service_apiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "scans_scans_service_scansservice",
+      "target": "services_api_service_apiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "users_users_service_usersservice",
+      "target": "services_api_service_apiservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.component.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_features_dashboard_dashboard_component_spec_ts",
+      "target": "dashboard_dashboard_component_dashboardcomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.component.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_component_dashboardcomponent",
+      "target": "metric_card_metric_card_component_metriccardcomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_component_dashboardcomponent",
+      "target": "data_table_data_table_component_datatablecomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_component_dashboardcomponent",
+      "target": "data_table_data_table_component_column",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.component.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_component_dashboardcomponent",
+      "target": "dashboard_dashboard_service_dashboardservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.component.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_component_dashboardcomponent",
+      "target": "dashboard_dashboard_component_dashboardcomponent_ngoninit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.service.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_service_dashboardservice",
+      "target": "dashboard_dashboard_service_dashboardstats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/dashboard/dashboard.service.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "dashboard_dashboard_service_dashboardservice",
+      "target": "dashboard_dashboard_service_dashboardservice_getstats",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain-list.component.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_list_component_ts",
+      "target": "data_table_data_table_component_datatablecomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain-list.component.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_list_component_ts",
+      "target": "data_table_data_table_component_column",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain-list.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_list_component_ts",
+      "target": "src_app_features_domain_list_domain_service_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain-list.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_list_component_ts",
+      "target": "domain_list_domain_service_adminservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain-list.component.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_list_component_ts",
+      "target": "domain_list_domain_list_component_domainlistcomponent_ngoninit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_service_ts",
+      "target": "domain_list_domain_service_scanlistresponse",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_app_features_domain_list_domain_service_ts",
+      "target": "domain_list_domain_service_adminservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/domain-list/domain.service.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "domain_list_domain_service_adminservice",
+      "target": "domain_list_domain_service_adminservice_getallscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_service_plansservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_service_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_service_createplandto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_service_updateplandto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_component_planscomponent_ngoninit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_component_planscomponent_loadplans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_component_planscomponent_openaddmodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_component_planscomponent_openeditmodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_component_planscomponent_closemodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_component_planscomponent_saveplan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent",
+      "target": "plans_plans_component_planscomponent_deleteplan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent_ngoninit",
+      "target": "plans_plans_component_planscomponent_loadplans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.component.ts",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "plans_plans_component_planscomponent_openeditmodal",
+      "target": "plans_plans_service_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "plans_plans_service_plansservice",
+      "target": "plans_plans_service_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "plans_plans_service_plansservice",
+      "target": "plans_plans_service_createplandto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "plans_plans_service_plansservice",
+      "target": "plans_plans_service_updateplandto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "plans_plans_service_plansservice",
+      "target": "src_environments_environment_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "plans_plans_service_plansservice",
+      "target": "environments_environment_environment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "plans_plans_service_plansservice",
+      "target": "plans_plans_service_plansservice_getplans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/plans/plans.service.ts",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "plans_plans_service_plansservice",
+      "target": "plans_plans_service_plansservice_deleteplan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_service_scansservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_service_paginatedscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "users_users_service_usersservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "users_users_service_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_component_scanscomponent_ngoninit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_component_scanscomponent_loadusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_component_scanscomponent_loadscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_component_scanscomponent_onfilterchange",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_component_scanscomponent_nextpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent",
+      "target": "scans_scans_component_scanscomponent_prevpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent_ngoninit",
+      "target": "scans_scans_component_scanscomponent_loadusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent_ngoninit",
+      "target": "scans_scans_component_scanscomponent_loadscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent_onfilterchange",
+      "target": "scans_scans_component_scanscomponent_loadscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent_nextpage",
+      "target": "scans_scans_component_scanscomponent_loadscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.component.ts",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "scans_scans_component_scanscomponent_prevpage",
+      "target": "scans_scans_component_scanscomponent_loadscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "scans_scans_service_scansservice",
+      "target": "scans_scans_service_scan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "scans_scans_service_scansservice",
+      "target": "scans_scans_service_paginatedscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/scans/scans.service.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "scans_scans_service_scansservice",
+      "target": "scans_scans_service_scansservice_getallscans",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_service_usersservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_service_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_service_ssouser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_component_userscomponent_ngoninit",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_component_userscomponent_loadusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_component_userscomponent_openssomodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_component_userscomponent_closessomodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_component_userscomponent_adduser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent",
+      "target": "users_users_component_userscomponent_togglerevoke",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent_ngoninit",
+      "target": "users_users_component_userscomponent_loadusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent_adduser",
+      "target": "users_users_service_ssouser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.component.ts",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "users_users_component_userscomponent_togglerevoke",
+      "target": "users_users_service_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "users_users_service_usersservice",
+      "target": "users_users_service_user",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "users_users_service_usersservice",
+      "target": "users_users_service_ssouser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "users_users_service_usersservice",
+      "target": "users_users_service_usersservice_getusers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "users_users_service_usersservice",
+      "target": "users_users_service_usersservice_getssousers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "users_users_service_usersservice",
+      "target": "users_users_service_usersservice_adduserfromsso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/features/users/users.service.ts",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "users_users_service_usersservice",
+      "target": "users_users_service_usersservice_revokeuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/data-table/data-table.component.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_shared_components_data_table_data_table_component_spec_ts",
+      "target": "data_table_data_table_component_datatablecomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/data-table/data-table.component.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "data_table_data_table_component_datatablecomponent",
+      "target": "data_table_data_table_component_column",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/data-table/data-table.component.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "data_table_data_table_component_datatablecomponent",
+      "target": "data_table_data_table_component_datatablecomponent_onrowclick",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/layout/layout.component.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_shared_components_layout_layout_component_spec_ts",
+      "target": "layout_layout_component_layoutcomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "layout_layout_component_layoutcomponent",
+      "target": "layout_layout_component_layoutcomponent_username",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "layout_layout_component_layoutcomponent",
+      "target": "layout_layout_component_layoutcomponent_userinitial",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "layout_layout_component_layoutcomponent",
+      "target": "layout_layout_component_layoutcomponent_togglesidebar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/layout/layout.component.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "layout_layout_component_layoutcomponent",
+      "target": "layout_layout_component_layoutcomponent_logout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app/shared/components/metric-card/metric-card.component.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_app_shared_components_metric_card_metric_card_component_spec_ts",
+      "target": "metric_card_metric_card_component_metriccardcomponent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/environments/environment.prod.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_environments_environment_prod_ts",
+      "target": "src_environments_environment_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/environments/environment.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_environments_environment_ts",
+      "target": "environments_environment_environment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/app.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "index_app_root",
+      "target": "app_component_app_layout"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/app.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "app_component_app_layout",
+      "target": "layout_component_admin_layout"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "src/app/shared/components/layout/layout.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "layout_component_admin_layout",
+      "target": "dashboard_component_metric_card"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/features/dashboard/dashboard.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "dashboard_component_metric_card",
+      "target": "metric_card_component_stat_card"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/app/features/domain-list/domain-list.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "domain_list_component_data_table",
+      "target": "data_table_component_table"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "src/app/shared/components/layout/layout.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "layout_component_admin_layout",
+      "target": "plans_component_plans_management"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "src/app/shared/components/layout/layout.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "layout_component_admin_layout",
+      "target": "scans_component_all_scans"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "src/app/shared/components/layout/layout.component.html",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "layout_component_admin_layout",
+      "target": "users_component_application_users"
+    }
+  ],
+  "hyperedges": []
+}

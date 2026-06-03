@@ -1,0 +1,31 @@
+<div class="table-wrapper">
+  <table class="table">
+    <thead>
+      <tr>
+        <th *ngFor="let col of columns">{{ col.label }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of data" (click)="onRowClick(item)" class="table-row-hover">
+        <td *ngFor="let col of columns">
+          <span *ngIf="col.key === 'status'" class="badge" [ngClass]="{
+            'badge-success': item[col.key] === 'secure' || item[col.key] === 'completed' || item[col.key] === 'done',
+            'badge-danger': item[col.key] === 'vulnerable' || item[col.key] === 'failed',
+            'badge-blue': item[col.key] === 'scanning' || item[col.key] === 'running',
+            'badge-warning': item[col.key] === 'pending'
+          }">
+            {{ item[col.key] }}
+          </span>
+          <span *ngIf="col.key !== 'status'">
+            {{ item[col.key] }}
+          </span>
+        </td>
+      </tr>
+      <tr *ngIf="data.length === 0">
+        <td [attr.colspan]="columns.length" class="empty-state">
+          No data available
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

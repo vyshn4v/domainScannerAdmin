@@ -1,0 +1,355 @@
+{
+  "communities": {
+    "0": [
+      "domain_scanner_admin_angular_architect_build",
+      "domain_scanner_admin_angular_architect_extract_i18n",
+      "domain_scanner_admin_angular_architect_serve",
+      "domain_scanner_admin_angular_architect_test",
+      "domain_scanner_admin_angular_build_configurations",
+      "domain_scanner_admin_angular_build_defaultconfiguration",
+      "domain_scanner_admin_angular_configurations_development",
+      "domain_scanner_admin_angular_configurations_production",
+      "domain_scanner_admin_angular_development_extractlicenses",
+      "domain_scanner_admin_angular_development_optimization",
+      "domain_scanner_admin_angular_development_sourcemap",
+      "domain_scanner_admin_angular_domain_scanner_admin_architect",
+      "domain_scanner_admin_angular_options_allowedhosts",
+      "domain_scanner_admin_angular_options_assets",
+      "domain_scanner_admin_angular_options_browser",
+      "domain_scanner_admin_angular_options_buildtarget",
+      "domain_scanner_admin_angular_options_index",
+      "domain_scanner_admin_angular_options_outputpath",
+      "domain_scanner_admin_angular_options_polyfills",
+      "domain_scanner_admin_angular_options_scripts",
+      "domain_scanner_admin_angular_options_styles",
+      "domain_scanner_admin_angular_options_tsconfig",
+      "domain_scanner_admin_angular_production_budgets",
+      "domain_scanner_admin_angular_production_filereplacements",
+      "domain_scanner_admin_angular_production_outputhashing",
+      "domain_scanner_admin_angular_test_builder",
+      "domain_scanner_admin_angular_test_options"
+    ],
+    "1": [
+      "app_app_component_spec_compiled",
+      "app_app_component_spec_fixture",
+      "app_app_routes_routes",
+      "auth_auth_guard_authguard",
+      "auth_auth_service_authservice",
+      "auth_auth_service_authservice_currentuser",
+      "auth_auth_service_authservice_logout",
+      "auth_auth_service_authservice_redirecttologin",
+      "auth_auth_service_authservice_validatesession",
+      "layout_layout_component_layoutcomponent",
+      "layout_layout_component_layoutcomponent_logout",
+      "layout_layout_component_layoutcomponent_togglesidebar",
+      "layout_layout_component_layoutcomponent_userinitial",
+      "layout_layout_component_layoutcomponent_username",
+      "src_app_app_component_spec_ts",
+      "src_app_app_component_ts",
+      "src_app_app_config_ts",
+      "src_app_app_routes_ts",
+      "src_app_core_interceptors_auth_interceptor_ts",
+      "src_app_shared_components_layout_layout_component_spec_ts",
+      "src_main_ts"
+    ],
+    "2": [
+      "dashboard_dashboard_component_dashboardcomponent",
+      "dashboard_dashboard_component_dashboardcomponent_ngoninit",
+      "data_table_data_table_component_column",
+      "data_table_data_table_component_datatablecomponent",
+      "data_table_data_table_component_datatablecomponent_onrowclick",
+      "domain_list_domain_list_component_domainlistcomponent_ngoninit",
+      "domain_list_domain_service_adminservice",
+      "domain_list_domain_service_adminservice_getallscans",
+      "domain_list_domain_service_scanlistresponse",
+      "metric_card_metric_card_component_metriccardcomponent",
+      "src_app_features_dashboard_dashboard_component_spec_ts",
+      "src_app_features_domain_list_domain_list_component_ts",
+      "src_app_features_domain_list_domain_service_ts",
+      "src_app_shared_components_data_table_data_table_component_spec_ts",
+      "src_app_shared_components_metric_card_metric_card_component_spec_ts"
+    ],
+    "3": [
+      "plans_plans_component_planscomponent",
+      "plans_plans_component_planscomponent_closemodal",
+      "plans_plans_component_planscomponent_deleteplan",
+      "plans_plans_component_planscomponent_loadplans",
+      "plans_plans_component_planscomponent_ngoninit",
+      "plans_plans_component_planscomponent_openaddmodal",
+      "plans_plans_component_planscomponent_openeditmodal",
+      "plans_plans_component_planscomponent_saveplan",
+      "plans_plans_service_createplandto",
+      "plans_plans_service_plan",
+      "plans_plans_service_plansservice",
+      "plans_plans_service_plansservice_deleteplan",
+      "plans_plans_service_plansservice_getplans",
+      "plans_plans_service_updateplandto"
+    ],
+    "4": [
+      "users_users_component_userscomponent",
+      "users_users_component_userscomponent_adduser",
+      "users_users_component_userscomponent_closessomodal",
+      "users_users_component_userscomponent_loadusers",
+      "users_users_component_userscomponent_ngoninit",
+      "users_users_component_userscomponent_openssomodal",
+      "users_users_component_userscomponent_togglerevoke",
+      "users_users_service_ssouser",
+      "users_users_service_user",
+      "users_users_service_usersservice",
+      "users_users_service_usersservice_adduserfromsso",
+      "users_users_service_usersservice_getssousers",
+      "users_users_service_usersservice_getusers",
+      "users_users_service_usersservice_revokeuser"
+    ],
+    "5": [
+      "angular_json",
+      "domain_scanner_admin_angular_cli",
+      "domain_scanner_admin_angular_cli_analytics",
+      "domain_scanner_admin_angular_domain_scanner_admin_prefix",
+      "domain_scanner_admin_angular_domain_scanner_admin_projecttype",
+      "domain_scanner_admin_angular_domain_scanner_admin_root",
+      "domain_scanner_admin_angular_domain_scanner_admin_schematics",
+      "domain_scanner_admin_angular_domain_scanner_admin_sourceroot",
+      "domain_scanner_admin_angular_newprojectroot",
+      "domain_scanner_admin_angular_projects",
+      "domain_scanner_admin_angular_schema",
+      "domain_scanner_admin_angular_version",
+      "readme_domainscanneradmin"
+    ],
+    "6": [
+      "dashboard_dashboard_service_dashboardservice",
+      "dashboard_dashboard_service_dashboardservice_getstats",
+      "dashboard_dashboard_service_dashboardstats",
+      "environments_environment_environment",
+      "services_api_service_apiservice",
+      "services_api_service_apiservice_delete",
+      "services_api_service_apiservice_get",
+      "services_api_service_apiservice_post",
+      "services_api_service_apiservice_put",
+      "src_environments_environment_prod_ts",
+      "src_environments_environment_ts"
+    ],
+    "7": [
+      "domain_scanner_admin_package_devdependencies",
+      "domain_scanner_admin_package_devdependencies_angular_cli",
+      "domain_scanner_admin_package_devdependencies_angular_devkit_build_angular",
+      "domain_scanner_admin_package_devdependencies_jasmine_core",
+      "domain_scanner_admin_package_devdependencies_karma",
+      "domain_scanner_admin_package_devdependencies_karma_chrome_launcher",
+      "domain_scanner_admin_package_devdependencies_karma_coverage",
+      "domain_scanner_admin_package_devdependencies_karma_jasmine",
+      "domain_scanner_admin_package_devdependencies_karma_jasmine_html_reporter",
+      "domain_scanner_admin_package_devdependencies_types_jasmine",
+      "domain_scanner_admin_package_devdependencies_typescript"
+    ],
+    "8": [
+      "domain_scanner_admin_package_dependencies",
+      "domain_scanner_admin_package_dependencies_angular_animations",
+      "domain_scanner_admin_package_dependencies_angular_common",
+      "domain_scanner_admin_package_dependencies_angular_compiler",
+      "domain_scanner_admin_package_dependencies_angular_core",
+      "domain_scanner_admin_package_dependencies_angular_forms",
+      "domain_scanner_admin_package_dependencies_angular_platform_browser",
+      "domain_scanner_admin_package_dependencies_angular_router",
+      "domain_scanner_admin_package_dependencies_rxjs",
+      "domain_scanner_admin_package_dependencies_tslib",
+      "domain_scanner_admin_package_dependencies_zone_js"
+    ],
+    "9": [
+      "scans_scans_component_scanscomponent",
+      "scans_scans_component_scanscomponent_loadscans",
+      "scans_scans_component_scanscomponent_loadusers",
+      "scans_scans_component_scanscomponent_nextpage",
+      "scans_scans_component_scanscomponent_ngoninit",
+      "scans_scans_component_scanscomponent_onfilterchange",
+      "scans_scans_component_scanscomponent_prevpage",
+      "scans_scans_service_paginatedscans",
+      "scans_scans_service_scan",
+      "scans_scans_service_scansservice",
+      "scans_scans_service_scansservice_getallscans"
+    ],
+    "10": [
+      "domain_scanner_admin_package_name",
+      "domain_scanner_admin_package_private",
+      "domain_scanner_admin_package_scripts",
+      "domain_scanner_admin_package_scripts_build",
+      "domain_scanner_admin_package_scripts_ng",
+      "domain_scanner_admin_package_scripts_start",
+      "domain_scanner_admin_package_scripts_test",
+      "domain_scanner_admin_package_scripts_watch",
+      "domain_scanner_admin_package_version",
+      "package_json"
+    ],
+    "11": [
+      "app_component_app_layout",
+      "dashboard_component_metric_card",
+      "index_app_root",
+      "layout_component_admin_layout",
+      "metric_card_component_stat_card",
+      "plans_component_plans_management",
+      "scans_component_all_scans",
+      "users_component_application_users"
+    ],
+    "12": [
+      "vscode_launch_configurations",
+      "vscode_launch_json",
+      "vscode_launch_version"
+    ],
+    "13": [
+      "vscode_tasks_json",
+      "vscode_tasks_tasks",
+      "vscode_tasks_version"
+    ],
+    "14": [
+      "data_table_component_table",
+      "domain_list_component_data_table"
+    ],
+    "15": [
+      "vscode_extensions_json",
+      "vscode_extensions_recommendations"
+    ],
+    "16": [
+      "tsconfig_app_json"
+    ],
+    "17": [
+      "tsconfig_json"
+    ],
+    "18": [
+      "tsconfig_spec_json"
+    ]
+  },
+  "cohesion": {
+    "0": 0.10256410256410256,
+    "1": 0.11428571428571428,
+    "2": 0.1619047619047619,
+    "3": 0.1978021978021978,
+    "4": 0.1978021978021978,
+    "5": 0.15384615384615385,
+    "6": 0.2,
+    "7": 0.18181818181818182,
+    "8": 0.18181818181818182,
+    "9": 0.2909090909090909,
+    "10": 0.2,
+    "11": 0.25,
+    "12": 0.6666666666666666,
+    "13": 0.6666666666666666,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0
+  },
+  "gods": [
+    {
+      "id": "domain_scanner_admin_angular_test_options",
+      "label": "options",
+      "degree": 14
+    },
+    {
+      "id": "plans_plans_component_planscomponent",
+      "label": "PlansComponent",
+      "degree": 11
+    },
+    {
+      "id": "services_api_service_apiservice",
+      "label": "ApiService",
+      "degree": 10
+    },
+    {
+      "id": "scans_scans_component_scanscomponent",
+      "label": "ScansComponent",
+      "degree": 10
+    },
+    {
+      "id": "users_users_component_userscomponent",
+      "label": "UsersComponent",
+      "degree": 10
+    },
+    {
+      "id": "auth_auth_service_authservice",
+      "label": "AuthService",
+      "degree": 9
+    },
+    {
+      "id": "users_users_service_usersservice",
+      "label": "UsersService",
+      "degree": 9
+    },
+    {
+      "id": "plans_plans_service_plansservice",
+      "label": "PlansService",
+      "degree": 8
+    },
+    {
+      "id": "layout_layout_component_layoutcomponent",
+      "label": "LayoutComponent",
+      "degree": 8
+    },
+    {
+      "id": "dashboard_dashboard_component_dashboardcomponent",
+      "label": "DashboardComponent",
+      "degree": 7
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Admin Layout",
+      "target": "app-metric-card",
+      "source_files": [
+        "src/app/shared/components/layout/layout.component.html",
+        "src/app/features/dashboard/dashboard.component.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `app-metric-card` unexpectedly reaches hub `Admin Layout`"
+    },
+    {
+      "source": "Admin Layout",
+      "target": "Plans Management",
+      "source_files": [
+        "src/app/shared/components/layout/layout.component.html",
+        "src/app/features/plans/plans.component.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `Plans Management` unexpectedly reaches hub `Admin Layout`"
+    },
+    {
+      "source": "Admin Layout",
+      "target": "All Scans",
+      "source_files": [
+        "src/app/shared/components/layout/layout.component.html",
+        "src/app/features/scans/scans.component.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `All Scans` unexpectedly reaches hub `Admin Layout`"
+    },
+    {
+      "source": "Admin Layout",
+      "target": "Application Users",
+      "source_files": [
+        "src/app/shared/components/layout/layout.component.html",
+        "src/app/features/users/users.component.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; peripheral node `Application Users` unexpectedly reaches hub `Admin Layout`"
+    },
+    {
+      "source": "PlansComponent",
+      "target": "CreatePlanDto",
+      "source_files": [
+        "src/app/features/plans/plans.component.ts",
+        "src/app/features/plans/plans.service.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "peripheral node `CreatePlanDto` unexpectedly reaches hub `PlansComponent`"
+    }
+  ],
+  "tokens": {
+    "input": 7162,
+    "output": 2016
+  }
+}

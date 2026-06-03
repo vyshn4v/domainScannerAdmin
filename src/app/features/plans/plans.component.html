@@ -1,0 +1,138 @@
+<div class="page-header">
+  <div class="page-header-left">
+    <h1 class="page-title">Plans Management</h1>
+    <p class="page-subtitle">Configure billing plans and scanner limits</p>
+  </div>
+  <div class="page-header-right">
+    <button class="btn btn-primary" (click)="openAddModal()">New Plan</button>
+  </div>
+</div>
+
+<div class="card">
+  <div *ngIf="isLoading" class="empty-state">
+    <p>Loading plans...</p>
+  </div>
+  
+  <div *ngIf="!isLoading" class="table-wrapper">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Price</th>
+          <th>Requests / Plan</th>
+          <th>Validity (Days)</th>
+          <th>Billing Cycle</th>
+          <th>Permanent</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let plan of plans" class="table-row-hover">
+          <td>{{ plan.id }}</td>
+          <td style="font-weight: 600;">{{ plan.planName }}</td>
+          <td>{{ plan.price | currency }}</td>
+          <td>{{ plan.requestPerPlan }}</td>
+          <td>{{ plan.planValidityDays }}</td>
+          <td style="text-transform: capitalize;">{{ plan.billingCycle || 'Monthly' }}</td>
+          <td>
+            <span class="badge" [ngClass]="plan.isPermanentPlan ? 'badge-success' : 'badge-neutral'">
+              {{ plan.isPermanentPlan ? 'Yes' : 'No' }}
+            </span>
+          </td>
+          <td>
+            <div class="action-btns">
+              <button class="btn btn-ghost btn-sm" (click)="openEditModal(plan)">Edit</button>
+              <button class="btn btn-danger btn-sm" (click)="deletePlan(plan.id)">Delete</button>
+            </div>
+          </td>
+        </tr>
+        <tr *ngIf="plans.length === 0">
+          <td colspan="8" class="empty-state">No plans found. Create one.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Modal -->
+<div *ngIf="showModal" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 999; display: flex; align-items: center; justify-content: center;">
+  <div class="modal-card" style="width: 700px; max-width: 90%; z-index: 1000; background: var(--bg-surface); padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
+    <div class="modal-header">
+      <h2 class="modal-title">{{ isEditing ? 'Edit Plan' : 'New Plan' }}</h2>
+      <button class="modal-close" (click)="closeModal()">&times;</button>
+    </div>
+    
+    <div class="modal-body" style="max-height: 70vh; overflow-y: auto;">
+      <form #planForm="ngForm" (ngSubmit)="savePlan(false, planForm)">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.5rem;">
+          <div class="form-group">
+            <label class="form-label">Plan Name</label>
+            <input type="text" class="form-input" [(ngModel)]="formData.planName" name="planName" #planNameCtrl="ngModel" required minlength="3" [class.input-error]="planNameCtrl.invalid && (planNameCtrl.dirty || planNameCtrl.touched)">
+            <div class="error-message" *ngIf="planNameCtrl.invalid && (planNameCtrl.dirty || planNameCtrl.touched)" style="color: var(--danger); font-size: 0.85rem; margin-top: 4px;">
+              <span *ngIf="planNameCtrl.errors?.['required']">Plan name is required.</span>
+              <span *ngIf="planNameCtrl.errors?.['minlength']">Plan name must be at least 3 characters.</span>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Price</label>
+            <input type="number" class="form-input" [(ngModel)]="formData.price" name="price" #priceCtrl="ngModel" required min="0" [class.input-error]="priceCtrl.invalid && (priceCtrl.dirty || priceCtrl.touched)">
+            <div class="error-message" *ngIf="priceCtrl.invalid && (priceCtrl.dirty || priceCtrl.touched)" style="color: var(--danger); font-size: 0.85rem; margin-top: 4px;">
+              <span *ngIf="priceCtrl.errors?.['required']">Price is required.</span>
+              <span *ngIf="priceCtrl.errors?.['min']">Price cannot be negative.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Requests per Plan</label>
+            <input type="number" class="form-input" [(ngModel)]="formData.requestPerPlan" name="requestPerPlan" #requestsCtrl="ngModel" required min="1" [class.input-error]="requestsCtrl.invalid && (requestsCtrl.dirty || requestsCtrl.touched)">
+            <div class="error-message" *ngIf="requestsCtrl.invalid && (requestsCtrl.dirty || requestsCtrl.touched)" style="color: var(--danger); font-size: 0.85rem; margin-top: 4px;">
+              <span *ngIf="requestsCtrl.errors?.['required']">Requests limit is required.</span>
+              <span *ngIf="requestsCtrl.errors?.['min']">Must allow at least 1 request.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Validity (Days)</label>
+            <input type="number" class="form-input" [(ngModel)]="formData.planValidityDays" name="planValidityDays" #validityCtrl="ngModel" required min="1" [class.input-error]="validityCtrl.invalid && (validityCtrl.dirty || validityCtrl.touched)">
+            <div class="error-message" *ngIf="validityCtrl.invalid && (validityCtrl.dirty || validityCtrl.touched)" style="color: var(--danger); font-size: 0.85rem; margin-top: 4px;">
+              <span *ngIf="validityCtrl.errors?.['required']">Validity days are required.</span>
+              <span *ngIf="validityCtrl.errors?.['min']">Validity must be at least 1 day.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Billing Cycle</label>
+            <select class="form-input" [(ngModel)]="formData.billingCycle" name="billingCycle" required #billingCtrl="ngModel" [class.input-error]="billingCtrl.invalid && (billingCtrl.dirty || billingCtrl.touched)">
+              <option value="monthly">Monthly</option>
+              <option value="yearly">Yearly</option>
+            </select>
+            <div class="error-message" *ngIf="billingCtrl.invalid && (billingCtrl.dirty || billingCtrl.touched)" style="color: var(--danger); font-size: 0.85rem; margin-top: 4px;">
+              <span *ngIf="billingCtrl.errors?.['required']">Billing cycle is required.</span>
+            </div>
+          </div>
+
+          <div class="form-group" style="display: flex; align-items: flex-end; padding-bottom: 8px;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <input type="checkbox" id="isPermanent" [(ngModel)]="formData.isPermanentPlan" name="isPermanentPlan">
+              <label for="isPermanent" class="form-label" style="margin-bottom: 0;">Is Permanent Plan?</label>
+            </div>
+          </div>
+
+          <div class="form-group" *ngIf="!formData.isPermanentPlan" style="grid-column: span 2;">
+            <label class="form-label">Expiry Date</label>
+            <input type="date" class="form-input" [(ngModel)]="formData.expiryDate" name="expiryDate" style="color-scheme: dark;">
+            <div class="form-hint">Optional expiry date for this plan.</div>
+          </div>
+        </div>
+
+        <div class="form-actions" style="margin-top: 1.5rem; justify-content: flex-end; display: flex; gap: 1rem;">
+          <button type="button" class="btn btn-ghost" (click)="closeModal()">Cancel</button>
+          <button *ngIf="!isEditing" type="button" class="btn btn-secondary" (click)="savePlan(true, planForm)" [disabled]="planForm.invalid">Save & Add Another</button>
+          <button type="submit" class="btn btn-primary" [disabled]="planForm.invalid">{{ isEditing ? 'Update Plan' : 'Create Plan' }}</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

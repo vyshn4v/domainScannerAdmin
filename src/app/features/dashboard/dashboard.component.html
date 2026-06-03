@@ -1,0 +1,20 @@
+<div class="page-header">
+  <div class="page-header-left">
+    <h1 class="page-title">Dashboard Overview</h1>
+    <p class="page-subtitle">Monitor your domain scanning infrastructure</p>
+  </div>
+</div>
+
+<div class="stats-grid" *ngIf="!isLoading">
+  <app-metric-card 
+    *ngFor="let metric of metrics"
+    [title]="metric.title"
+    [value]="metric.value"
+    [icon]="metric.icon"
+    [trend]="metric.trend">
+  </app-metric-card>
+</div>
+
+<div *ngIf="isLoading" class="empty-state">
+  <p>Loading stats...</p>
+</div>

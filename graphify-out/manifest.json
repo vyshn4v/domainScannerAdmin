@@ -1,0 +1,187 @@
+{
+  "C:\\resume_project\\domain_scanner_admin\\angular.json": {
+    "mtime": 1779722827.1507826,
+    "ast_hash": "f8e348ed6a19a7c9a0da9636c85e0305",
+    "semantic_hash": "f8e348ed6a19a7c9a0da9636c85e0305"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\package.json": {
+    "mtime": 1779453535.9032495,
+    "ast_hash": "784c22359e6a6069e18f686c172fe318",
+    "semantic_hash": "784c22359e6a6069e18f686c172fe318"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\tsconfig.app.json": {
+    "mtime": 1779450918.4693778,
+    "ast_hash": "fee250d2fee37a9598c61876ccae0648",
+    "semantic_hash": "fee250d2fee37a9598c61876ccae0648"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\tsconfig.json": {
+    "mtime": 1779450918.45639,
+    "ast_hash": "cd8942e188dfd191752d1290f34b14a5",
+    "semantic_hash": "cd8942e188dfd191752d1290f34b14a5"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\tsconfig.spec.json": {
+    "mtime": 1779450918.4698844,
+    "ast_hash": "b7d323263ce129bc8805819a8bbd0e2a",
+    "semantic_hash": "b7d323263ce129bc8805819a8bbd0e2a"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\.vscode\\extensions.json": {
+    "mtime": 1779450918.4583876,
+    "ast_hash": "66fd9e60d4633b6099fe02e06a7075ea",
+    "semantic_hash": "66fd9e60d4633b6099fe02e06a7075ea"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\.vscode\\launch.json": {
+    "mtime": 1779450918.459388,
+    "ast_hash": "430386a2f03e9d559664c196344c121b",
+    "semantic_hash": "430386a2f03e9d559664c196344c121b"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\.vscode\\tasks.json": {
+    "mtime": 1779450918.459388,
+    "ast_hash": "d2fc2624d783980be281b4cf0acc2455",
+    "semantic_hash": "d2fc2624d783980be281b4cf0acc2455"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\main.ts": {
+    "mtime": 1779450918.466906,
+    "ast_hash": "b5c1d106e573fea21ef1ad9e4360e77a",
+    "semantic_hash": "b5c1d106e573fea21ef1ad9e4360e77a"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\app.component.spec.ts": {
+    "mtime": 1779450918.4613883,
+    "ast_hash": "299c858defde8f3a202fc063713152e3",
+    "semantic_hash": "299c858defde8f3a202fc063713152e3"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\app.component.ts": {
+    "mtime": 1779451140.7219481,
+    "ast_hash": "9df120cff6bda21256801228fe0c8cb9",
+    "semantic_hash": "9df120cff6bda21256801228fe0c8cb9"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\app.config.ts": {
+    "mtime": 1779453482.0383298,
+    "ast_hash": "f70426073694ed85c89c9b34fc01ed54",
+    "semantic_hash": "f70426073694ed85c89c9b34fc01ed54"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\app.routes.ts": {
+    "mtime": 1779547602.7438962,
+    "ast_hash": "19ad8e62bdb0f5baf835d785f4b32b8f",
+    "semantic_hash": "19ad8e62bdb0f5baf835d785f4b32b8f"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\core\\auth\\auth.guard.ts": {
+    "mtime": 1779453500.433629,
+    "ast_hash": "a9553927cd9fa533dda220012e85b409",
+    "semantic_hash": "a9553927cd9fa533dda220012e85b409"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\core\\auth\\auth.service.ts": {
+    "mtime": 1779547801.1593487,
+    "ast_hash": "15d4bc569f027c176a0181f3866cc3d0",
+    "semantic_hash": "15d4bc569f027c176a0181f3866cc3d0"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\core\\interceptors\\auth.interceptor.ts": {
+    "mtime": 1779531911.5235124,
+    "ast_hash": "723165c38fc9c675e4a7ca5299a2e79e",
+    "semantic_hash": "723165c38fc9c675e4a7ca5299a2e79e"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\core\\services\\api.service.ts": {
+    "mtime": 1779451969.7621043,
+    "ast_hash": "aae025d34e39c54e33ae7aa371a1b421",
+    "semantic_hash": "aae025d34e39c54e33ae7aa371a1b421"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\dashboard\\dashboard.component.spec.ts": {
+    "mtime": 1779451074.3499525,
+    "ast_hash": "4ed86e6e9ed3d9affee9df47006858bf",
+    "semantic_hash": "4ed86e6e9ed3d9affee9df47006858bf"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\dashboard\\dashboard.component.ts": {
+    "mtime": 1779451974.8517513,
+    "ast_hash": "eae494481f1fc9f16deccbc8a5733c24",
+    "semantic_hash": "eae494481f1fc9f16deccbc8a5733c24"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\dashboard\\dashboard.service.ts": {
+    "mtime": 1779532019.380658,
+    "ast_hash": "d9ed4ff75b5d00774b667b2a6d26b616",
+    "semantic_hash": "d9ed4ff75b5d00774b667b2a6d26b616"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\domain-list\\domain-list.component.spec.ts": {
+    "mtime": 1779451076.0486813,
+    "ast_hash": "fe9ce9e40d345a5f1a2e0a1b4248ee76",
+    "semantic_hash": "fe9ce9e40d345a5f1a2e0a1b4248ee76"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\domain-list\\domain-list.component.ts": {
+    "mtime": 1779451993.6730194,
+    "ast_hash": "ac398fa7d9f42f7ed5d27427e9e31aa6",
+    "semantic_hash": "ac398fa7d9f42f7ed5d27427e9e31aa6"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\domain-list\\domain.service.ts": {
+    "mtime": 1779451991.49038,
+    "ast_hash": "d2f116b3822c4c79270ee5c19375b4c2",
+    "semantic_hash": "d2f116b3822c4c79270ee5c19375b4c2"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\plans\\plans.component.ts": {
+    "mtime": 1779547544.8068514,
+    "ast_hash": "319390db042a44849e50f4720b9b23cd",
+    "semantic_hash": "319390db042a44849e50f4720b9b23cd"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\plans\\plans.service.ts": {
+    "mtime": 1779547892.7279358,
+    "ast_hash": "5b3a98ca4a058c307fe33c9128567c88",
+    "semantic_hash": "5b3a98ca4a058c307fe33c9128567c88"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\scans\\scans.component.ts": {
+    "mtime": 1779532779.6901028,
+    "ast_hash": "506dfcc6ab489d14a0f4ea51bf096732",
+    "semantic_hash": "506dfcc6ab489d14a0f4ea51bf096732"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\scans\\scans.service.ts": {
+    "mtime": 1779532769.8845365,
+    "ast_hash": "20475e1b0ae2ae42ff88a8bf885f8f55",
+    "semantic_hash": "20475e1b0ae2ae42ff88a8bf885f8f55"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\users\\users.component.ts": {
+    "mtime": 1779532733.9357307,
+    "ast_hash": "9fcbe485997d0a2a23d3592de3bc34e6",
+    "semantic_hash": "9fcbe485997d0a2a23d3592de3bc34e6"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\features\\users\\users.service.ts": {
+    "mtime": 1779532713.7694783,
+    "ast_hash": "8c40810b612f0c9ea46a4c5d77494653",
+    "semantic_hash": "8c40810b612f0c9ea46a4c5d77494653"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\shared\\components\\data-table\\data-table.component.spec.ts": {
+    "mtime": 1779451071.0367916,
+    "ast_hash": "d9d8e6db62d326829b976ddefedf9dff",
+    "semantic_hash": "d9d8e6db62d326829b976ddefedf9dff"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\shared\\components\\data-table\\data-table.component.ts": {
+    "mtime": 1779451155.9623013,
+    "ast_hash": "9d32f9aabd85554a3402602a83350298",
+    "semantic_hash": "9d32f9aabd85554a3402602a83350298"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\shared\\components\\layout\\layout.component.spec.ts": {
+    "mtime": 1779451069.4084628,
+    "ast_hash": "9628657d21ad05f0d2d5a05f4a37cd54",
+    "semantic_hash": "9628657d21ad05f0d2d5a05f4a37cd54"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\shared\\components\\layout\\layout.component.ts": {
+    "mtime": 1779547801.2423587,
+    "ast_hash": "ca2ce32b130fecf066084d61b038c2c2",
+    "semantic_hash": "ca2ce32b130fecf066084d61b038c2c2"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\shared\\components\\metric-card\\metric-card.component.spec.ts": {
+    "mtime": 1779451072.6829867,
+    "ast_hash": "27ae414c88f1201156e11e4ad5ce398b",
+    "semantic_hash": "27ae414c88f1201156e11e4ad5ce398b"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\app\\shared\\components\\metric-card\\metric-card.component.ts": {
+    "mtime": 1779451338.2009034,
+    "ast_hash": "e621d409e5634b193c494bdd1809672e",
+    "semantic_hash": "e621d409e5634b193c494bdd1809672e"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\environments\\environment.prod.ts": {
+    "mtime": 1779724505.4468374,
+    "ast_hash": "7be303d93572ca22bbd8279c8fcee0d1",
+    "semantic_hash": "7be303d93572ca22bbd8279c8fcee0d1"
+  },
+  "C:\\resume_project\\domain_scanner_admin\\src\\environments\\environment.ts": {
+    "mtime": 1779519134.5892773,
+    "ast_hash": "84cf7ddbb966920ef5676cffbc752073",
+    "semantic_hash": "84cf7ddbb966920ef5676cffbc752073"
+  }
+}

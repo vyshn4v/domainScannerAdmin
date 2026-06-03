@@ -1,0 +1,103 @@
+<div class="page-header">
+  <div class="page-header-left">
+    <h1 class="page-title">All Scans</h1>
+    <p class="page-subtitle">Platform Activity</p>
+  </div>
+</div>
+
+<!-- Filters -->
+<div class="card" style="margin-bottom: 24px;">
+  <div class="card-header" style="flex-wrap: wrap; gap: 16px;">
+    <div class="form-group" style="margin-bottom: 0; flex: 1; min-width: 150px;">
+      <label class="form-label">Status</label>
+      <select class="form-select" [(ngModel)]="statusFilter" (change)="onFilterChange()">
+        <option value="">All Statuses</option>
+        <option value="pending">Pending</option>
+        <option value="running">Running</option>
+        <option value="completed">Completed</option>
+        <option value="failed">Failed</option>
+      </select>
+    </div>
+
+    <div class="form-group" style="margin-bottom: 0; flex: 1; min-width: 150px;">
+      <label class="form-label">User</label>
+      <select class="form-select" [(ngModel)]="userFilter" (change)="onFilterChange()">
+        <option value="">All Users</option>
+        <option *ngFor="let u of users" [value]="u.ssoUserId">{{ u.email }}</option>
+      </select>
+    </div>
+
+    <div class="form-group" style="margin-bottom: 0; flex: 1; min-width: 150px;">
+      <label class="form-label">Start Date</label>
+      <input type="date" class="form-input" [(ngModel)]="startDateFilter" (change)="onFilterChange()"
+        style="color-scheme: dark;">
+    </div>
+
+    <div class="form-group" style="margin-bottom: 0; flex: 1; min-width: 150px;">
+      <label class="form-label">End Date</label>
+      <input type="date" class="form-input" [(ngModel)]="endDateFilter" (change)="onFilterChange()"
+        style="color-scheme: dark;">
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div *ngIf="isLoading" class="empty-state">
+    <p>Loading scans...</p>
+  </div>
+
+  <div *ngIf="!isLoading && scansData" class="table-wrapper">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Domain</th>
+          <th>User</th>
+          <th>Type</th>
+          <th>Status</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let scan of scansData.items" class="table-row-hover">
+          <td>{{ scan.id }}</td>
+          <td style="font-weight: 600;">{{ scan.domain }}</td>
+          <td>
+            <div class="user-cell">
+              <div class="user-avatar-sm">{{ scan.user.email.charAt(0) || 'U' }}</div>
+              <div class="user-name">{{ scan.user.email || scan.ssoUserId }}</div>
+            </div>
+          </td>
+          <td style="text-transform: capitalize;">{{ scan.scanType || 'Standard' }}</td>
+          <td>
+            <span class="badge" [ngClass]="{
+              'badge-success': scan.status === 'completed' || scan.status === 'done',
+              'badge-danger': scan.status === 'failed',
+              'badge-blue': scan.status === 'running',
+              'badge-warning': scan.status === 'pending'
+            }">
+              {{ scan.status | uppercase }}
+            </span>
+          </td>
+          <td style="color: var(--text-muted);">{{ scan.createdAt | date:'short' }}</td>
+        </tr>
+        <tr *ngIf="scansData.items.length === 0">
+          <td colspan="6" class="empty-state">No scans found matching your filters.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Pagination -->
+    <div class="pagination">
+      <div style="margin-right: auto; font-size: 13px; color: var(--text-muted);">
+        Showing {{ ((scansData.page - 1) * scansData.limit) + 1 }} to {{ Math.min(scansData.page * scansData.limit,
+        scansData.total) }} of {{ scansData.total }} entries
+      </div>
+      <button class="page-btn" [class.btn-disabled]="scansData.page === 1" (click)="prevPage()">Prev</button>
+      <span class="page-btn page-btn--active">{{ scansData.page }}</span>
+      <button class="page-btn"
+        [class.btn-disabled]="scansData.page === scansData.totalPages || scansData.totalPages === 0"
+        (click)="nextPage()">Next</button>
+    </div>
+  </div>
+</div>

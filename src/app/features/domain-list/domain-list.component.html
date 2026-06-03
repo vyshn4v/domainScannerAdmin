@@ -1,0 +1,32 @@
+<div class="page-header">
+  <div class="page-header-left">
+    <h1 class="page-title">Monitored Domains</h1>
+    <p class="page-subtitle">Manage and scan all registered domains across all users</p>
+  </div>
+  <div class="page-header-right">
+    <button class="btn btn-primary">New Scan</button>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom: 24px;">
+  <div class="card-header" style="gap: 16px; flex-wrap: wrap;">
+    <div class="input-wrapper" style="flex: 1; min-width: 200px;">
+      <input type="text" class="form-input" placeholder="Search by domain name...">
+    </div>
+    <select class="form-select" style="flex: 1; min-width: 150px; max-width: 200px;">
+      <option value="">All Statuses</option>
+      <option value="secure">Secure</option>
+      <option value="vulnerable">Vulnerable</option>
+      <option value="scanning">Scanning</option>
+    </select>
+  </div>
+  
+  <div *ngIf="isLoading" class="empty-state">
+    <p>Loading global scans...</p>
+  </div>
+  
+  <app-data-table *ngIf="!isLoading"
+    [columns]="tableColumns"
+    [data]="domains">
+  </app-data-table>
+</div>
